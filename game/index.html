@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Light of Marrow Bay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="800"></canvas>
+
+  <header id="hud-top">
+    <div id="hud-title">THE LAST LIGHT <span>OF MARROW BAY</span></div>
+    <div id="hud-steps">STEPS <b id="steps-num">0</b></div>
+  </header>
+
+  <div id="hud-tip"></div>
+
+  <div id="hud-inventory">
+    <span class="inv-label">POCKET</span>
+    <div id="inv-slots"></div>
+  </div>
+
+  <div id="hud-dialogue"><b id="dlg-speaker">MARA</b><span id="dlg-text">The storm took our light, Pip. The bay is dark tonight — and a dark bay eats ships.</span></div>
+
+  <footer id="hud-help">CLICK a hotspot to walk there &amp; use it &nbsp;·&nbsp; 1 / 2 / 3 jump to a hotspot &nbsp;·&nbsp; E use nearest &nbsp;·&nbsp; Click Mara to ask her</footer>
+
+  <section id="screen-title" class="screen">
+    <h1>THE LAST LIGHT<br>OF MARROW BAY</h1>
+    <p class="tag">A lighthouse gone dark. A keeper who remembers. One small apprentice.</p>
+    <div class="howto">
+      <h3>HOW TO PLAY</h3>
+      <p><b>Click</b> a glowing hotspot — Pip walks over and uses it.</p>
+      <p><b>1 / 2 / 3</b> — jump to the logbook, the lamp, the sea-chest.</p>
+      <p><b>Click Mara</b> — she remembers everything you have done, and hints what is next.</p>
+      <p>Read the logbook, find the key, open the chest, and light the lamp before dawn.</p>
+    </div>
+    <p class="cta">CLICK OR PRESS ENTER TO BEGIN</p>
+  </section>
+
+  <section id="screen-end" class="screen hidden">
+    <h1 id="end-head">THE LIGHT IS BACK</h1>
+    <p class="tag" id="end-sub">Dawn breaks over Marrow Bay.</p>
+    <dl id="end-stats"></dl>
+    <p id="end-rank"></p>
+    <p class="cta">PRESS R TO PLAY AGAIN</p>
+  </section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
